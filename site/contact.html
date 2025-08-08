@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Связаться — NEBULA Digital</title>
+  <meta name="description" content="Связаться с NEBULA Digital: расскажите о задачах — предложим решение и план." />
+  <link rel="canonical" href="https://example.com/contact.html" />
+  <link rel="icon" type="image/svg+xml" href="/assets/img/logo.svg" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+  <script>(function(){try{var s=localStorage.getItem('theme');if(s==='light')document.documentElement.classList.add('light');else if(s==='dark')document.documentElement.classList.remove('light');else if(window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.classList.add('light');}}catch(e){}})();</script>
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container site-nav">
+      <a href="/" class="brand"><img src="/assets/img/logo.svg" alt="" width="28" height="28" /><span>NEBULA Digital</span></a>
+      <nav aria-label="Основная навигация">
+        <button class="menu-toggle" data-menu-toggle aria-expanded="false" aria-label="Меню">☰</button>
+        <div class="nav-links" id="nav">
+          <a href="/services.html">Услуги</a>
+          <a href="/case-studies.html">Кейсы</a>
+          <a href="/about.html">О нас</a>
+          <a href="/blog.html">Блог</a>
+          <a href="/contact.html" aria-current="page">Связаться</a>
+        </div>
+      </nav>
+      <div class="nav-actions"><button class="theme-toggle" data-theme-toggle aria-pressed="false">🌓</button></div>
+    </div>
+  </header>
+
+  <main class="section container">
+    <nav class="breadcrumbs small" aria-label="Хлебные крошки">
+      <a href="/">Главная</a><span aria-hidden="true">/</span><span>Связаться</span>
+    </nav>
+
+    <header class="stack-md reveal">
+      <h1>Расскажите о задаче</h1>
+      <p class="lead max-w-narrow">Опишите продукт, ограничения и желаемые сроки — подготовим план и оценку.</p>
+    </header>
+
+    <form class="card stack-md" data-contact-form novalidate>
+      <div class="form-row">
+        <div>
+          <label class="small muted" for="name">Имя</label>
+          <input id="name" name="name" class="input" placeholder="Иван" required />
+        </div>
+        <div>
+          <label class="small muted" for="email">Email</label>
+          <input id="email" name="email" type="email" class="input" placeholder="you@example.com" required />
+        </div>
+      </div>
+      <div>
+        <label class="small muted" for="message">Сообщение</label>
+        <textarea id="message" name="message" class="textarea" placeholder="Коротко о продукте и цели" required></textarea>
+      </div>
+      <button class="btn primary" type="submit">Отправить</button>
+      <p class="small" data-form-output aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <p class="small muted">© 2025 NEBULA Digital</p>
+      <a class="small" href="/">На главную</a>
+    </div>
+  </footer>
+
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>
